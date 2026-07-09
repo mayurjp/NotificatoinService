@@ -1,0 +1,30 @@
+# Ignore build output
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Ignore .NET artifacts
+*.nupkg
+*.snupkg
+packages/
+
+# Ignore IDE files
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
+
+# Ignore coverage reports
+coverage/
+*.lcov
+*.coverage
+
+# Ignore docker volumes
+data/
